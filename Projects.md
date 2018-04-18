@@ -83,16 +83,12 @@
 
 ***
 
-### Visualizing sound to invoke synesthesia
+### Using machine learning to model risk and impact of peer-to-peer online microlending
 * #### Description: 
-    * Use Python, JavaScript, and three.js libraries to visualize sound as colors in an attempt to train the brain to view sound. 
-    * Aims: To replicate synesthesia in individuals without it to cause an amalgamation of senses.
+    * 
 
 * #### Team:
-   * Giselle Requejo
-   * Shen Han
-   * Fiona Fan
-   * Jim Choi
+   * Owen Leddy
    * `Add_your_name_here`
 
 ***
