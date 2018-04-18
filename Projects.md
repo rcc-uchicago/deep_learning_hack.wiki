@@ -131,3 +131,12 @@
 * #### Team:
    * Graham Fetterman
    * `Add_your_name_here`
+
+***
+
+* ### Description:
+     * My project is to develop an algorithm that takes input from photodiodes and gives an exact output of the location of particles that are optically trapped within a confined region of space. 
+
+* #### Team:
+   * Kameron Mehling
+   * `Add_your_name_here`
