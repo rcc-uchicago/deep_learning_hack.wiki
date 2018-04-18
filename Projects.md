@@ -25,14 +25,11 @@
 
 *** 
 
-### [Vibrotactile Volume Rendering for VR Scientific Presentation](https://github.com/RCCVisHack/vibrotactile_volume_rendering)
+### [Predicting health care costs from claims data using deep learning]()
 * #### Description:
-   * Using existing haptics in VR controllers to augment interactions w/ volume reconstructions + make scientific
-presentation more accessible to blind/blind-deaf individuals
-   * Jas: “During VR demos of my existing work, users have responded positively to haptic feedback when interacting with 3D buttons. The hackathon will be a fun opportunity to explore haptics for scientific presentation, which may add to my viz and art practices.”
-   * Hardware: Microsoft MR
+   * 
 * #### Team:
-   * Jas (Eduoard) Brooks
+   * Maya Lozinski
    * `Add_your_name_here`
 
 *** 
