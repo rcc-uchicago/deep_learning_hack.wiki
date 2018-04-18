@@ -74,14 +74,11 @@
 
 ***
 
-### [Mapping Chicago neighborhoods using Choropleth in D3](http://bl.ocks.org/stevenae/8362841)
+### [AI engine for Medical Diagnosis by Images]()
 * #### Description:
-   * The Chloropleth in Javascript D3 is designed to visualize data about counties within the U.S., but what if one wanted to use smaller divisions, like neighborhoods in Chicago?  We will be modifying the Chloropleth framework to display GeoJSON entities provided by the city of Chicago, and then we will link that map to various neighborhood-level data sources.
-
+   * 
 * #### Team:
-   * Jamie Olds
-   * Cosmin Deaconu
-   * Jeff Tharsen
+   * Attilio Caravelli
    * `Add_your_name_here`
 
 ***
