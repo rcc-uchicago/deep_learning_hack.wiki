@@ -111,3 +111,13 @@
    * David Levin
    * `Add_your_name_here`
 
+***
+
+### [Long Short-Term Memory Network for financial time series prediction]()
+* #### Description:
+    * 
+    
+* #### Team:
+   * Elliot Layden
+   * Mingjie Jiao
+   * `Add_your_name_here`
