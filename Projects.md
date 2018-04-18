@@ -44,11 +44,12 @@
 
 *** 
 
-### [Use Customized DNN to predict IO latency in black-box SSD]() 
+### [Use Customized DNN to Predict IO Latency in Black-Box SSD]() 
 * #### Description:
    * 
 * #### Team:
    * Mingzhe Hao
+   * Riza Suminto
    * `Add_your_name_here`
 
 ***
