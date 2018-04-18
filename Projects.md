@@ -4,7 +4,7 @@
 
 ***
 
-### [Analyse atmospheric cloud registers on multispectral remote sensing data, using a VAE]()
+### [Analyse Atmospheric Cloud Registers on Multispectral Remote Sensing Data, using a VAE]()
 * #### Description:
    * 
 
@@ -25,7 +25,7 @@
 
 *** 
 
-### [Predicting health care costs from claims data using deep learning]()
+### [Predicting Health Care Costs from Claims Data using Deep Learning]()
 * #### Description:
    * 
 * #### Team:
@@ -34,7 +34,7 @@
 
 *** 
 
-### [News citation finder using Wikipedia data and convolutional neural nets for text matching]()
+### [News Citation Finder using Wikipedia Data and CNNs for Text Matching]()
 * #### Description:
    * 
 
