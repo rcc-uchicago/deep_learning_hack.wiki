@@ -44,19 +44,11 @@
 
 *** 
 
-### Multi-view stereo 3D reconstruction 
+### [Use Customized DNN to predict IO latency in black-box SSD]() 
 * #### Description:
-   * Accurate, large-scale 3D reconstruction of buildings on campus (or more ambitiously, of a large chunk of campus such as the quad) using a state-of-the-art structure-from-motion/multi-view stereo implementation such as COLMAP.   
-   * The project could consist of the following steps:
-       * Camera calibration--using OpenCV (writing simple python/C++ code) and a calibration pattern (printing out a checkboard and pasting it onto cardboard) to get the camera parameters.  This step is strictly not required by software like [COLMAP](https://colmap.github.io/index.html) but it would result in higher-quality point clouds
-       * Walking around campus with the DSLR (it's basically [this](https://cdn-4.nikon-cdn.com/e/Q5NM96RZZo-YRYNeYvAi9beHK4x3L-8mX69Pbfins6uoaVNXHwOCnUTkkiDJrrHl/Views/25472_D3100_right.png) camera) to gather a few hundred images from various viewpoints, aiming to get good coverage
-       * Using SfM software to reconstruct the building point clouds and multi-view stereo to densify the reconstructions
-       * If there's time, [georeferencing](https://en.wikipedia.org/wiki/Georeferencing) the point clouds to create an accurate 3D walk-through map
-   * [Here](https://www.youtube.com/watch?v=GdPeydPbM0g&list=PLRXRxTxAgO0dZSEtBTQxX0ObLJ_g7yVku)'s an example of a famous structure-from-motion where an uncalibrated set of tourist photographs were used to reconstruct various buildings in Rome and Venice (these point clouds are rather sparse).
-   * Aims: The result would be a 3D point cloud (and/or mesh) of a building/buildings on campus that could then be imported into graphics software and then rendered as a walk-through movie or in a VR headset, etc.
-   * Hardware: DSLR camera
+   * 
 * #### Team:
-   * Igor Vasiljevic
+   * Mingzhe Hao
    * `Add_your_name_here`
 
 ***
