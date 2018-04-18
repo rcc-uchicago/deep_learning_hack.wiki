@@ -93,16 +93,11 @@
 
 ***
 
-### Virtual Yoga Trainer
+### Application of neural network to allocating teaching best practice labels to classroom transcript data
 * #### Description:
-    * 1) Visualize the activation layers of a tensorflow model that does human pose classification.
-    * 2) Visualize learned features from a trained ResNet Classifier in higher dimensional space (probably via t-SNE). 
-    * This is an example of the classification algorithm implemented in a mobile application that does Yoga Pose classification: 
-     ![](https://github.com/rcc-uchicago/vishack/blob/master/JieYin_Demo3.gif)
-    
-
+    * 
     
 * #### Team:
-   * Jay Ong
+   * Frank Greco
    * `Add_your_name_here`
 
