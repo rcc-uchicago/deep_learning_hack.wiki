@@ -83,7 +83,7 @@
 
 ***
 
-### Using machine learning to model risk and impact of peer-to-peer online microlending
+### [Using machine learning to model risk and impact of peer-to-peer online microlending]()
 * #### Description: 
     * 
 
@@ -93,11 +93,19 @@
 
 ***
 
-### Application of neural network to allocating teaching best practice labels to classroom transcript data
+### [Application of neural network to allocating teaching best practice labels to classroom transcript data]()
 * #### Description:
     * 
     
 * #### Team:
    * Frank Greco
+   * `Add_your_name_here`
+
+### [Separation of speech from noise]()
+* #### Description:
+    * 
+    
+* #### Team:
+   * David Levin
    * `Add_your_name_here`
 
