@@ -34,13 +34,12 @@
 
 *** 
 
-### [3D modeling of data structures](https://github.com/RCCVisHack/3Ddatastructures)
+### [News citation finder using Wikipedia data and convolutional neural nets for text matching]()
 * #### Description:
-   * The project itself is creating 3D models of data types by randomly generating values, by using OpenSCAD to code the models instead of drawing them by hand. 
-   * Sydney: “Part of my time constraint was that while I wanted to build functions to do this, I ended up hard-coding in all the shapes and their dimensions and ended up making only 3 data structures: lists, trees, and matrices. I wanted to include dataframes and networks, and I was brainstorming more before our time got prohibitively limited. I worked on making functions over the summer a little, but because of other commitments, I didn't get very far and they don't do much.”
+   * 
 
 * #### Team:
-   * Sydney Purdue
+   * Siddharth Sachdeva
    * `Add_your_name_here`
 
 *** 
