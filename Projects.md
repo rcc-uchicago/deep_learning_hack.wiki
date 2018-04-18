@@ -109,16 +109,6 @@
 
 ***
 
-### [Separation of Speech from Noise]()
-* #### Description:
-    * 
-    
-* #### Team:
-   * David Levin
-   * `Add_your_name_here`
-
-***
-
 ### [Long Short-Term Memory Network for financial time series prediction]()
 * #### Description:
     * 
