@@ -69,6 +69,7 @@
    * 
 * #### Team:
    * Priscilla Mannuel
+   * Natasha Nath
    * `Add_your_name_here`
 
 ***
