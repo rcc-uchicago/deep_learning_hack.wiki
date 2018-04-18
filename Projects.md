@@ -64,21 +64,11 @@
 
 ***
 
-### [3D visualization of energy/vorticity distribution of confined turbulent flows using Houdini](https://github.com/RCCVisHack/houdini_turbulence)
+### [Deep learning app for resource watch]()
 * #### Description:
-   * Use [SlideFX Houdini](https://www.sidefx.com/) in order to visualize our experimental results beautifully. We have a 3D data (x, y, z, energy) taken from the experiments stored as [text images](https://imagej.nih.gov/ij/docs/guide/146-26.html) (See Sect. 26.10.4) that can be loaded on ImageJ.
-   * The project consists of two parts:
-       * 1) Visualization of 3D energy isosurfaces
-       * 2) 3D Visualization of the experiment
-   * Preliminary work for part 1): 3D visualization of the data was attempted on ImageJ, [MayaVi](http://docs.enthought.com/mayavi/mayavi/) (python), and [Imaris3D/4D](http://www.bitplane.com/imaris/imaris) software – see the provided samples
-   * SlideFX Houdini might do a better/equivalent job. Also, it is a good starting point for us to learn about Houdini.
-   * We were inspired by the capability of Houdini in 3D visualization as shown in papers such as [this](http://multires.caltech.edu/pubs/Smoke.pdf).
-   * We conduct experiments of colliding multiple smoke rings. It would be nice to have a schematic animation of the experiments, and Houdini seems to be helpful.
-   * Aims: Get familiar with [SlideFX](https://www.sidefx.com/) Houdini in order to visualize the experimental results beautifully.
+   * 
 * #### Team:
-   * Takumi Matsuzawa
-   * Robert Morton
-   * Michael David Cronin
+   * Priscilla Mannuel
    * `Add_your_name_here`
 
 ***
