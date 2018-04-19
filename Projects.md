@@ -29,15 +29,6 @@
 
 *** 
 
-### [Predicting Health Care Costs from Claims Data using Deep Learning]()
-* #### Description:
-   * 
-* #### Team:
-   * Maya Lozinski
-   * `Add_your_name_here`
-
-*** 
-
 ### [News Citation Finder using Wikipedia Data and CNNs for Text Matching]()
 * #### Description:
    * 
