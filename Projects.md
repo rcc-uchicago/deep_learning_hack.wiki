@@ -113,7 +113,7 @@
 
 ***
 
-### []()
+### [Generalizing automated birdsong labeling across individuals](https://github.com/gfetterman/deepchirp)
 * #### Description:
     * A previous grad student in my advisor's lab (Margoliash lab, OBA/neuroscience) adapted a published CNN for auto-labeling of birdsong from audio recordings using Keras. In its current form, however, it requires hand-labeled training data for each individual bird (as their songs are unique). I plan to leverage common spectral and temporal structure across individual songs to allow a network trained on one bird's song to generalize to other songs. (A simple example: bird 1's song is "abcde", while bird 2's song is "mnopq"; however, bird 1's syllable "a" is spectrally nearly identical to bird 2's syllable "p". Such similarities are very common in this species.) This would significantly reduce the amount of hand-labeled training data needed.
     
