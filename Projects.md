@@ -25,6 +25,7 @@
 * #### Team:
    * Kyoung whan Choe
    * Can Liu
+   * Mayank
    * `Add_your_name_here`
 
 *** 
