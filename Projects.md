@@ -22,6 +22,7 @@
     * Download the dataset [here](http://places2.csail.mit.edu/download.html)
     * Aims: Our long-term goal is to generate hypotheses about the brain on scene understanding, and I think deep neural nets are a fantastic toy model.
     * So, with this Hackathon, we will start to play with the data and model to see to make it better/faster and more understandable, like http://netdissect.csail.mit.edu/
+    * [Documentation](https://github.com/kywch/deep-learning-practice/blob/master/RCC_midway2.md) for using Jupyter with GPU nodes on Midway.
 * #### Team:
    * Kyoung whan Choe
    * Can Liu
