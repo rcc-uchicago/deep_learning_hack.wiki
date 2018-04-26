@@ -21,6 +21,7 @@
     * In total, Places contains more than 10 million images comprising 400+ unique scene categories. The dataset features 5000 to 30,000 training images per class, consistent with real-world frequencies of occurrence. Using convolutional neural networks (CNN), Places dataset allows learning of deep scene features for various scene recognition tasks, with the goal to establish new state-of-the-art performances on scene-centric benchmarks. Here we provide the Places Database and the trained CNNs for academic research and education purposes. 
     * Download the dataset [here](http://places2.csail.mit.edu/download.html). The data has been downloaded: /project/rcc/deep_learning_hack/places_devkit/
     * Aims: Our long-term goal is to generate hypotheses about the brain on scene understanding, and I think deep neural nets are a fantastic toy model. So, with this Hackathon, we will start to play with the data and model to see to make it better/faster and more understandable, like http://netdissect.csail.mit.edu/, https://github.com/CSAILVision/NetDissect-Lite
+    * Also the time to train a model using a RCC node should be examined as well: https://dawn.cs.stanford.edu/benchmark , https://github.com/fastai/imagenet-fast
     * [Documentation](https://github.com/kywch/deep-learning-practice/blob/master/RCC_midway2.md) for using Jupyter with GPU nodes on Midway.
 * #### Team:
    * Kyoung whan Choe
