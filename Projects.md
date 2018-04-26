@@ -73,15 +73,6 @@
 
 ***
 
-### [AI engine for Medical Diagnosis by Images]()
-* #### Description:
-   * 
-* #### Team:
-   * Attilio Caravelli
-   * `Add_your_name_here`
-
-***
-
 ### [Using machine learning to model risk and impact of peer-to-peer online microlending]()
 * #### Description: 
     * 
