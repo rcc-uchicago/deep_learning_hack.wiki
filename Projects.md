@@ -56,7 +56,6 @@
     * 
 * #### Team:
    * Zev Chonoles
-   * Isabel Leal
    * `Add_your_name_here`
 
 
