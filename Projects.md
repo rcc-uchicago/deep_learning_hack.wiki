@@ -114,6 +114,18 @@
    * `Add_your_name_here`
 
 ***
+
+### [Use of NLP to Score Sentiment of Social Media Posts]()
+* #### Description:
+    * We will attempt to solve the problem of sentiment analysis of social media posts. The project is not yet started, so we will work together on choosing the social media platform that we will use and the network model. 
+    * Some research example can be found [here](https://www.researchgate.net/publication/279208470_Twitter_Sentiment_Analysis_Using_Deep_Convolutional_Neural_Network). 
+    
+* #### Team:
+   * Justin Ishikawa
+   * `Add_your_name_here`
+
+
+***
 * ### Description:
      * My project is to develop an algorithm that takes input from photodiodes and gives an exact output of the location of particles that are optically trapped within a confined region of space. 
 
