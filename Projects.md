@@ -114,6 +114,16 @@
    * `Add_your_name_here`
 
 ***
+
+### [Discriminating Psychosis Diagnosis from Resting State fMRI Data]()
+* #### Description:
+    * I am proposing a project to use deep learning to develop a classification algorithm to "discriminate/diagnose" bipolar, schizophrenia, and healthy individuals based on their resting state neuroimaging data. The project will build off work in the neuroimaging field using MVPA "Multivoxel Pattern Analysis" or machine learning methods to analyze fMRI data and classify brain states. 
+    
+* #### Team:
+   * Victoria Okuneye
+   * `Add_your_name_here`
+
+***
 * ### Description:
      * My project is to develop an algorithm that takes input from photodiodes and gives an exact output of the location of particles that are optically trapped within a confined region of space. 
 
