@@ -51,17 +51,6 @@
 
 ***
 
-### [Use deep learning to classify arXiv papers in mathematics]()
-* #### Description: 
-    * 
-* #### Team:
-   * Zev Chonoles
-   * `Add_your_name_here`
-
-
-
-***
-
 ### [Deep learning app for resource watch]()
 * #### Description:
    * 
