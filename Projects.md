@@ -128,12 +128,12 @@
 
 ### [DeepDoodles - Using deep learning to draw doodles of everyday objects](https://github.com/colinquirk/DeepDoodles)
 * #### Inspiration:
-    * In middle school, I played an online version of Pictionary called iSketch. Sadly, it is out of date and difficult (if not impossible) to get working, but a number of similar games exist now (i.e. DrawSomething). The rules generally follow those of Pictionary. You are given a limited amount of time to draw a word. Other players then try to guess that word within the time limit. The general goal of this project is to build an AI that can play this game.
+    * In middle school, I played an online version of Pictionary called [iSketch](http://isketch.net/isketch.html). Sadly, it is out of date and difficult (if not impossible) to get working, but a number of similar games exist now (i.e. DrawSomething). The rules generally follow those of Pictionary. You are given a limited amount of time to draw a word. Other players then try to guess that word within the time limit. The general goal of this project is to build an AI that can play this game.
 
 * #### Background:
     * Deep learning has excelled in many fields, but two of the most impressive have been image recognition and style transfer.
-    * Google has already solved half of Pictionary, with their Quick, Draw! project. This game had people draw a word, and had their algorithm guess the category. Luckily for us, they have open-sourced all the data. Afterwards, AutoDraw was created to allow you to quickly make nice drawings.
-    * Other projects have explored style transfer with very cool results. Most relevant are projects that go from drawings to photos [1, 2].
+    * Google has already solved half of Pictionary, with their [Quick, Draw! project](https://quickdraw.withgoogle.com/). This game had people draw a word, and had their algorithm guess the category. Luckily for us, they have open-sourced all the [data](https://github.com/googlecreativelab/quickdraw-dataset). Afterwards, [AutoDraw](https://www.autodraw.com/) was created to allow you to quickly make nice drawings.
+    * Other projects have explored style transfer with [very cool results](https://arxiv.org/pdf/1705.06830.pdf). Most relevant are projects that go from drawings to photos [[1](https://affinelayer.com/pixsrv/), [2](https://github.com/junyanz/iGAN)].
     * To date, I don't think anyone has solved the pressing issues surrounding getting deep learning to generate doodles from images.
 
 * #### Specific Goals:
