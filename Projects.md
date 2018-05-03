@@ -75,7 +75,7 @@
 * #### Description:
     * This project looks at closed caption transcripts taken from classroom videos and seeks to identify teacher behavior relative to prescribed teaching "best practice" frameworks. 
     * The transcripts are labeled according to such practices.
-    * This far we have experimented with various natural language clustering and classification algorithms (e.g., K-means, KNN, LDA, linear SVC, LSI ) applied directly to  the transcripts in  order to tease out and visualize feature information  (e.g., speech acts, language tone, topic drift ) that can be fed into downstream algorithms to potentially identify classroom behaviors from discourse. We have a number of challenges to overcome. One  key challenge is how to account for  the context in which an utterance is spoken in the course of a class.  For this, we would like to start experimenting with RNN and LSTM methods. 
+    * Thus far we have experimented with various natural language clustering and classification algorithms (e.g., K-means, KNN, LDA, linear SVC, LSI ) applied directly to  the transcripts in  order to tease out and visualize feature information  (e.g., speech acts, language tone, topic drift ) that can be fed into downstream algorithms to potentially identify classroom behaviors from discourse. We have a number of challenges to overcome. One  key challenge is how to account for  the context in which an utterance is spoken in the course of a class.  For this, we would like to start experimenting with RNN and LSTM methods. 
     
 * #### Team:
    * Frank Greco
