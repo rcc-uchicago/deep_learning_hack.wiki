@@ -143,6 +143,17 @@
    * Colin Quirk
    * `Add_your_name_here`
 
+****
+### [Reddit-Suspicious-Accounts] (https://github.com/szmurlo/Reddit-Suspicious-Accounts)
+* #### Description:
+    * An attempt to categorize 'suspicious accounts' on Reddit
+    * On April 10, 2018 u/spez/ noted 900 accounts that were banned for suspicious activity. I'm interested in developing a program that can search for similar accounts.
+    * [Suspicious accounts](https://www.reddit.com/wiki/suspiciousaccounts)
+    * [Reddit 2017 Transparency Report](https://www.reddit.com/r/announcements/comments/8bb85p/reddits_2017_transparency_report_and_suspect/)
+    
+* #### Team:
+   *  Andrew Szmurlo
+   * `Add_your_name_here`
 
 ***
 * ### Description:
