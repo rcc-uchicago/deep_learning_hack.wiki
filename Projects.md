@@ -4,12 +4,19 @@
 
 ***
 
-### [Analyse Atmospheric Cloud Registers on Multispectral Remote Sensing Data, using a VAE]()
+### [Analysis of Atmospheric Cloud Registers on Multispectral Remote Sensing Data, using an Autoencoder]()
 * #### Description:
-   * 
+   * Atmospheric clouds play an important role in Earth's radiation budget (between 21-41% of the solar radiative flux process in atmosphere are impacted by clouds). Still we have only one project in such domain, which, despite efforts and money spent, doesn't use remote sensed data at its full potential. Back in 1990's there was an important succession of efforts in cloud characterization, by texture analysis, using computer vision methods to obtain metrics. Most of such efforts got stuck by: the lack of accessible computational power; scalability of algotirthms; lack of generalization of learned representations across spatiotemporal scales and data sources.
+   * On this hackathon, I intend to use a [MODIS](https://modis.gsfc.nasa.gov/) product, [MOD09GA](https://lpdaac.usgs.gov/dataset_discovery/modis/modis_products_table/mod09ga_v006), as a data source for cloud characterization. The idea is to collect image samples from regions assigned to a certain cloud class (for ex.: ISCCP assigned regions as Cumulus, Nimbus, Cirrus, Stratus, etc.) and build a convolutional autoencoder to generate a synthetic output that resembles the source data. 
+   * The goal is, once reached convergence, analyse the learned weights of hidden layers, expecting to find variance in such responses. Once found such "energy envelope" peaks, the idea is isolate them, and deconvolve each one. Ideally, it would show a component of the total linear combination of textures present in such domain, and therefore, it would be nice to interpret if these patterns actually characterize a new cloud class.
+   * Currently there is a staging workflow in construction, with images being preprocessed and exported with [Google Earth Engine](https://earthengine.google.com/), using a [TensorFlow TFRecord](https://www.tensorflow.org/programmers_guide/datasets#consuming_tfrecord_data) container, to a Google Drive endpoint, which is accessed by a [Google Colaboratory](https://research.google.com/colaboratory/unregistered.html) notebook. In there, I've already built a parser, for the TFRecord exported from GEE, but is still missing to link it to the autoencoder network. 
+   * The initial design of such network it would be close to the one disclosed in the [Keras blog](https://blog.keras.io/building-autoencoders-in-keras.html), most specifically the Deep Convolutional Autoencoder example. Some changes that I want to implement is to run a data augmentation routine for such exported patches using an [ImageDataGenerator class](https://keras.io/preprocessing/image/#imagedatagenerator-class) for rotations, flips, histogram normalization, among others.
+   * Within this, it emerges a main issue which is how to feed data using TF tensors into Keras.
+   * A secondary issue is regarding plotting the hidden layer images, which is feasible, but I currently need to learn on how to do this.
+   * This is a project run at the [Center for Robust Decision Making on Climate and Energy Policy(RDCEP)](http://rdcep.org), and it is a main part of my master paper work, and funded by the [UChicago Data Science for Energy and Environment Research](http://nrt.geosci.uchicago.edu/home/home.html) initiative. A high-level presentation on the subject done at [RDCEP](http://rdcep.org)/[EPIC](https://epic.uchicago.edu/) Lunch & Learn is available [here](https://docs.google.com/presentation/d/1t72EeFrrep5sT7IJzda1C4i-5JW7uxkmi8vzmssIN9s/edit?usp=sharing).
 
 * #### Team:
-   * Ricardo Barros Lourenco
+   * [Ricardo Barros Lourenço](http://about.me/ricardobarroslourenco)
    * `Add_your_name_here`
 
 ***
