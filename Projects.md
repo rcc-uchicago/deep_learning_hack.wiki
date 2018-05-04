@@ -167,7 +167,7 @@
 
 ***
 
-### Benchmarking of Deep Learning models for object detection using Pascal VOC 2012 challenge dataset
+### [Benchmarking of Deep Learning models for object detection using Pascal VOC 2012 challenge dataset]()
 * ### Description:
      * The goal of the project is to run object detection on the Pascal VOC 2012 dataset using models like (YOLO, Fast-RCNN, Faster-RCNN etc) and create a benchmark using various model and external parameters.
 
