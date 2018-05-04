@@ -174,6 +174,7 @@
 * #### Team:
    * Nathasha Nath
    * Priscilla Mannuel
+   * Alena Lukina
    * `Add_your_name_here`
 
 ***
