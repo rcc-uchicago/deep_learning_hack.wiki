@@ -156,7 +156,7 @@
 ***
 ### [Attention Reader]()
 * ### Description:
-     * We will implement the method described in [this paper](https://arxiv.org/pdf/1606.02858.pdf)
+     * We will try to reproduce the results in [this paper](https://arxiv.org/pdf/1606.02858.pdf)
 
 * ### Team:
    * Xiaoan Ding
