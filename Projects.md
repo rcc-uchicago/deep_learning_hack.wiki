@@ -154,10 +154,11 @@
    * Alexander Belikov
    * `Add_your_name_here`
 
-*** 
-### [Attention Reader]
+***
+### [End-to-End Relation Extraction using LSTMson Sequences and Tree Structures]()
 * ### Description:
-      * We will reproduce the result described in [this paper] (https://arxiv.org/pdf/1606.02858.pdf)
+     * We will implement the method described in [this paper](https://arxiv.org/pdf/1601.00770.pdf)
+
 * ### Team:
-    * Xiaoan Ding
-    * Lang Yu
+   * Alexander Belikov
+   * `Add_your_name_here`
