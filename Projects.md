@@ -36,46 +36,6 @@
    * Mayank
    * `Add_your_name_here`
 
-*** 
-
-### [News Citation Finder using Wikipedia Data and CNNs for Text Matching]()
-* #### Description:
-   * 
-
-* #### Team:
-   * Siddharth Sachdeva
-   * `Add_your_name_here`
-
-*** 
-
-### [Use Customized DNN to Predict IO Latency in Black-Box SSD]() 
-* #### Description:
-   * 
-* #### Team:
-   * Mingzhe Hao
-   * Riza Suminto
-   * `Add_your_name_here`
-
-***
-
-### [Deep learning app for resource watch]()
-* #### Description:
-   * 
-* #### Team:
-   * Priscilla Mannuel
-   * Natasha Nath
-   * `Add_your_name_here`
-
-***
-
-### [Using machine learning to model risk and impact of peer-to-peer online microlending]()
-* #### Description: 
-    * 
-
-* #### Team:
-   * Owen Leddy
-   * `Add_your_name_here`
-
 ***
 
 ### [Application of neural network to allocating teaching best practice labels to classroom transcript data]()
