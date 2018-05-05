@@ -34,8 +34,7 @@
    * Kyoung whan Choe
    * Can Liu
    * Mayank
-   * `Add_your_name_here`
-
+   * Ying Li
 ***
 
 ### [Application of neural network to allocating teaching best practice labels to classroom transcript data]()
