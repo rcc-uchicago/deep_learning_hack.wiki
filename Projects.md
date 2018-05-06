@@ -148,13 +148,12 @@
    * `Add_your_name_here`
 
 ***
-### [End-to-End Relation Extraction using LSTMson Sequences and Tree Structures]()
+### [Relation Extraction using Bidirectional LSTMs]()
 * ### Description:
-     * We will implement the method described in [this paper](https://arxiv.org/pdf/1601.00770.pdf)
+     * We will study the relation extraction method proposed in [this paper](https://arxiv.org/pdf/1601.00770.pdf)
 
 * ### Team:
    * Alexander Belikov
-   * `Add_your_name_here`
 
 ***
 ### [Attention Reader]()
