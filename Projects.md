@@ -15,9 +15,17 @@
    * A secondary issue is regarding plotting the hidden layer images, which is feasible, but I currently need to learn on how to do this.
    * This is a project run at the [Center for Robust Decision Making on Climate and Energy Policy(RDCEP)](http://rdcep.org), and it is a main part of my master paper work, and funded by the [UChicago Data Science for Energy and Environment Research](http://nrt.geosci.uchicago.edu/home/home.html) initiative. A high-level presentation on the subject done at [RDCEP](http://rdcep.org)/[EPIC](https://epic.uchicago.edu/) Lunch & Learn is available [here](https://docs.google.com/presentation/d/1t72EeFrrep5sT7IJzda1C4i-5JW7uxkmi8vzmssIN9s/edit?usp=sharing).
 
+* #### Updates:
+   * Built a data feeder from TFRecord parsed in TF to a Keras environment :heart:
+   * Data augmentation routine throws an internal exception. Trying to figure out if it has an easy solution. :broken_heart:
+   * Autoencoder model set, and training. Scores are still low (~30% accuracy), but is good to be training already. :heart:
+   * Tensorboard is running (remembering that I'm running things on Google colaboratory, in which we can't ssh a VM). :heart:
+   * However, having issues to plot hidden layers embeddings with Tensorboard. It seems that is an [open issue](https://github.com/tensorflow/tensorflow/issues/16532#issuecomment-386900554) with such callback in Keras. Visualizing such embeddings is possible out of Keras, but reduces the ability of analysis (such as classifying embeddings with t-sne plots). :broken_heart:
+
+
 * #### Team:
    * [Ricardo Barros Lourenço](http://about.me/ricardobarroslourenco)
-   * `Add_your_name_here`
+ 
 
 ***
 
