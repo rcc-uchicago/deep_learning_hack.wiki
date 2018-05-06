@@ -93,6 +93,7 @@
     
 * #### Team:
    * Victoria Okuneye
+   * Teodora Szasz
    * `Add_your_name_here`
 
 ***
