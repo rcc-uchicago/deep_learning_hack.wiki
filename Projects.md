@@ -31,7 +31,7 @@
     * Also the time to train a model using a RCC node should be examined as well: https://dawn.cs.stanford.edu/benchmark , https://github.com/fastai/imagenet-fast
     * [Documentation](https://github.com/kywch/deep-learning-practice/blob/master/RCC_midway2.md) for using Jupyter with GPU nodes on Midway.
 
-* Interim results: We trained a ResNet 18 classifier from scratch that classifies nature, indoor, and outdoor (urban), and we overlayed the class activation map on top of the input image. https://github.com/kywch/places365/blob/master/run_placesCNN_unified.ipynb 
+* #### Interim results: We trained a ResNet 18 classifier from scratch that classifies nature, indoor, and outdoor (urban), and we overlayed the class activation map on top of the input image. https://github.com/kywch/places365/blob/master/run_placesCNN_unified.ipynb 
 
 * #### Team:
    * Kyoung whan Choe
