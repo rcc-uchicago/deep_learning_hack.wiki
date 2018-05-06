@@ -59,6 +59,12 @@
     
 * #### Team:
    * Frank Greco
+   * Richard Mikel
+   * Ken S. W. Wong
+   * Clare S. Y. Huang
+   * Orrin Murray
+   * Orest Xherija
+   * Cornelia Bailey
    * `Add_your_name_here`
 
 ***
