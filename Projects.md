@@ -78,6 +78,8 @@
     * We aim to analyze DC taxi cab data and leaks to major news outlets. Our plan is to scrape twitter for information about the timing of major news stories and connect this to information about DC taxi traffic flow. The taxi data is also freely available online. I.e., do coincident taxi rides between the headquarters of a major newspaper and the Capitol predict leaks. In order to fit our regression model, we will implement a deep neural network by using tensor flow. We intend to use the midway GPU cluster.
     * Github repository with preliminary results: [https://github.com/wmcass/DCTaxiCab](https://github.com/wmcass/DCTaxiCab)
     
+* #### Update:
+    * https://wmcass.github.io/DCTaxiCab/
 * #### Team:
    * William Cassidy
    * Walter Zhang
