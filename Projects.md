@@ -160,10 +160,15 @@
    * `Add_your_name_here`
 
 ***
-### [Relation Extraction using Bidirectional LSTMs]()
+* ### [The study of relation extraction using LSTMs on sequences and tree structures]()
 * ### Description:
-     * We will study the relation extraction method proposed in [this paper](https://arxiv.org/pdf/1601.00770.pdf)
+     * We will study the relation extraction method proposed in [Arxiv:1601.00770](https://arxiv.org/abs/1601.00770)
 
+* #### Updates:
+   * Encountered problems with deployment of https://github.com/tticoin/LSTM-ER. Apart from minor fixable problems, icu4c lib became the main hindrance.
+   * Scrutinized the feature generation pipeline: generation of part-of-speech tags and dependency types by StanfordCoreNLP. The data stuctures surrounding the grammatical representation are complex: each word is lemmatized, encoded, tagged at multiple levels, is part of an entity. Entities form phrases, which are represented as trees, and can be express relations.
+   * Toy-model: implemented an LSTM in Keras for predicting the next word in sequence based on PennTreeBank data.
+   * Future plans: adjust the original model for the gene-gene interaction data. See the potential for generalization for the previously unseen relation detection.
 * ### Team:
    * Alexander Belikov
 
