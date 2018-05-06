@@ -19,6 +19,7 @@
    * Built a data feeder from TFRecord parsed in TF to a Keras environment :heart:
    * Data augmentation routine throws an internal exception. Trying to figure out if it has an easy solution. :broken_heart:
    * Autoencoder model set, and training. Scores are still low (~30% accuracy), but is good to be training already. :heart:
+![Tensorboard Output](https://dl.dropboxusercontent.com/s/iksk2ev1dpcnep8/Captura%20de%20Tela%202018-05-06%20%C3%A0s%2014.04.31.png?dl=0)
    * Tensorboard is running (remembering that I'm running things on Google colaboratory, in which we can't ssh a VM). :heart:
    * However, having issues to plot hidden layers embeddings with Tensorboard. It seems that is an [open issue](https://github.com/tensorflow/tensorflow/issues/16532#issuecomment-386900554) with such callback in Keras. Visualizing such embeddings is possible out of Keras, but reduces the ability of analysis (such as classifying embeddings with t-sne plots). :broken_heart:
 
