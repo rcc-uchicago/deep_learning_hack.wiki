@@ -109,7 +109,7 @@
     * We will attempt to solve the problem of sentiment analysis of social media posts. The project is not yet started, so we will work together on choosing the social media platform that we will use and the network model. 
     * Some research example can be found [here](https://www.researchgate.net/publication/279208470_Twitter_Sentiment_Analysis_Using_Deep_Convolutional_Neural_Network). 
     
-    * ###Updates:
+* ###Updates:
       *During the Deep Learning Hackathon I was able to create a Convolution Neural Network using Keras and TensorFlow on the back-end.  20,000 Tweets were processed using a combination of [spaCy](https://spacy.io/) and [NLTK's Stopword Corpus.](https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/packages/corpora/stopwords.zip) To create a ground truth, I ran my database of tweets through IBM's Watson Natural Language Understanding API for document sentiment and took 17,000 of those tweets to train the Convolutional Neural Network.  Using this model, with 1,000 Epochs I was able to get a holdback set accuracy of 69%.  Further work includes building a similarly sized hand-scored set of tweets with sentiment and also comparing the results of the model against NLP API offerings at Amazon, Microsoft, and Google.
 * #### Team:
    * Justin Ishikawa
