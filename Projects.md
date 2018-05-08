@@ -67,6 +67,12 @@
    * Cornelia Bailey
    * `Add_your_name_here`
 
+* ####  Updates
+   * Produced a simple sequential neural network alternative  (relu-> softmax using adam optimizer and categorical-crossentropy optimizer) to the naive-bayes speech act classifier used in the atlas_voting decision-regions-scored pipeline. 
+   * Produced a (first pass ) neural network that classified sentences as to whether they were uttered by a teacher or a student. (Training examples were those utterances in the transcript corpus that were tagged as to speaker.) The goal is to used this differentiation of speaker as a feature in downstream efforts to classify a transcript according to best practice labels.
+   * Corrected a minor anomaly in the creation of the annotation vector associated with a transcript.
+
+  
 ***
 
 ### [Generalizing automated birdsong labeling across individuals](https://github.com/gfetterman/deepchirp)
