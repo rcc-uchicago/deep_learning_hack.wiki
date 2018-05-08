@@ -23,6 +23,18 @@
    * Tensorboard is running (remembering that I'm running things on Google colaboratory, in which we can't ssh a VM). :heart:
    * However, having issues to plot hidden layers embeddings with Tensorboard. It seems that is an [open issue](https://github.com/tensorflow/tensorflow/issues/16532#issuecomment-386900554) with such callback in Keras. Visualizing such embeddings is possible out of Keras, but reduces the ability of analysis (such as classifying embeddings with t-sne plots). :broken_heart:
 
+* #### Update(May 8th)
+   * Now able to plot the hidden layer weights :heart:
+
+   * First convolutional layer mapping:
+
+![First convolutional layer mapping](https://dl.dropboxusercontent.com/s/qexcbmhts5vjwlz/Captura%20de%20Tela%202018-05-08%20%C3%A0s%2011.45.45.png?dl=0)
+
+   * Last convolutional layer mapping:
+
+![Last convolutional layer mapping](https://dl.dropboxusercontent.com/s/j8gkspfm8jmfgu8/Captura%20de%20Tela%202018-05-08%20%C3%A0s%2011.46.00.png?dl=0)
+
+
 
 * #### Team:
    * [Ricardo Barros Lourenço](http://about.me/ricardobarroslourenco)
